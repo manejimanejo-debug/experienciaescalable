@@ -1,90 +1,62 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>C1RCO Escalable</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
-body{background:#09090f;color:#fff}
-header{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;position:sticky;top:0;background:#09090fee}
-.logo{font-size:34px;font-weight:800;color:#fff}
-.logo span{color:#ff2d2d}
-nav a{color:#ddd;text-decoration:none;margin:0 18px}
-.btn{padding:14px 26px;border:2px solid #ff2d2d;border-radius:999px;color:#fff;text-decoration:none}
-.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:70px 8%;gap:40px}
-h1{font-size:72px;line-height:1}
-.red{color:#ff3838}
-p{margin:25px 0;color:#c7c7c7;line-height:1.8}
-.cta{display:flex;gap:20px}
-.primary,.secondary{padding:18px 34px;border-radius:999px;text-decoration:none;font-weight:700}
-.primary{background:#ff2d2d;color:#fff}
-.secondary{border:2px solid #666;color:#fff}
-.tent{
-height:520px;border-radius:30px;
-background:radial-gradient(circle at center,#551111,#120b17 70%);
-display:flex;align-items:center;justify-content:center;
-font-size:180px;
-box-shadow:0 0 60px rgba(255,0,0,.15);
-}
-.features{
-margin:40px 8%;
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px}
-.card{
-background:#11111a;border:1px solid #27273a;border-radius:20px;padding:30px}
-.card h3{margin-bottom:10px;color:#fff}
-.stats{margin:40px 8%;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stat{background:#11111a;padding:30px;border-radius:20px;text-align:center}
-.num{font-size:48px;font-weight:800;color:#ff2d2d}
-@media(max-width:900px){
-.hero{grid-template-columns:1fr}
-.features,.stats{grid-template-columns:1fr 1fr}
-h1{font-size:48px}
-}
+body{background:#09090b;color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;background:
+radial-gradient(circle at 20% 20%,rgba(255,0,0,.18),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(255,120,0,.14),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(255,255,255,.05),transparent 35%);
+filter:blur(30px);z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;position:sticky;top:0;background:#09090bcc;backdrop-filter:blur(12px)}
+.logo{font-size:32px;font-weight:800}.logo span{color:#ff3b3b}
+nav a{color:#ddd;text-decoration:none;margin:0 14px}
+.btn,.cta{background:linear-gradient(135deg,#ff2d2d,#ff6b00);padding:15px 28px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;display:inline-block}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:70px 8%}
+.badge{display:inline-block;padding:8px 16px;border:1px solid #ff4d4d;border-radius:999px;color:#ffb0b0;margin-bottom:18px}
+h1{font-size:64px;line-height:1.05}.accent{color:#ff4d4d}
+p{color:#b9b9c7;line-height:1.8;margin:24px 0}
+.mock{height:520px;border-radius:28px;background:linear-gradient(180deg,#241111,#120f19);display:flex;align-items:center;justify-content:center;box-shadow:0 0 60px rgba(255,0,0,.18);font-size:170px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding:0 8% 80px}
+.card{background:#111119;border:1px solid #272734;border-radius:22px;padding:28px}
+.card h3{margin-bottom:12px;color:#ff6868}
+footer{text-align:center;padding:40px;color:#888;border-top:1px solid #222}
+@media(max-width:900px){.hero{grid-template-columns:1fr}h1{font-size:44px}.mock{height:340px;font-size:120px}header{flex-wrap:wrap;gap:10px}}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">🎪 C<span>1</span>RCO <small style="font-size:16px;color:#ff4d4d">ESCALABLE</small></div>
+<div class="logo">🎪 C<span>1</span>RCO ESCALABLE</div>
 <nav>
-<a href="#">Inicio</a>
-<a href="#">Beneficios</a>
-<a href="#">Cómo funciona</a>
-<a href="#">Resultados</a>
-<a href="#">FAQ</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#como">Cómo funciona</a>
+<a href="#faq">FAQ</a>
 </nav>
-<a class="btn" href="#">Escribinos</a>
+<a class="btn" href="https://wa.me/5491126328537">WhatsApp</a>
 </header>
 
 <section class="hero">
 <div>
-<h1>Convertimos contactos olvidados en <span class="red">ventas reales</span></h1>
-<p>Automatizamos WhatsApp, reactivamos clientes inactivos y convertimos tu base de datos en una máquina de ventas. Pagás únicamente cuando obtenés resultados.</p>
-<div class="cta">
-<a href="#" class="primary">Quiero mi prueba gratis</a>
-<a href="#" class="secondary">Ver cómo funciona</a>
+<div class="badge">🚀 Automatización + Reactivación</div>
+<h1>Escalá tus juegos con un <span class="accent">circo de resultados</span></h1>
+<p>Automatizamos seguimientos, recuperamos clientes inactivos y convertimos conversaciones en ventas. Todo con una imagen moderna inspirada en un circo premium.</p>
+<a class="cta" href="https://wa.me/5491126328537">Solicitar demo</a>
 </div>
-</div>
-<div class="tent">🎪</div>
+<div class="mock">🎪</div>
 </section>
 
-<section class="features">
-<div class="card"><h3>🎯 Reactivación</h3><p>Recuperamos clientes que dejaron de responder.</p></div>
-<div class="card"><h3>🤖 Automatización</h3><p>Seguimientos automáticos 24/7.</p></div>
-<div class="card"><h3>💬 Conversaciones</h3><p>Mensajes personalizados.</p></div>
-<div class="card"><h3>📈 Escalabilidad</h3><p>Más oportunidades, más ventas.</p></div>
+<section id="beneficios" class="cards">
+<div class="card"><h3>🤖 Automatización</h3><p>Flujos inteligentes de WhatsApp.</p></div>
+<div class="card"><h3>📈 Escalabilidad</h3><p>Más oportunidades con tu base existente.</p></div>
+<div class="card"><h3>🎯 Seguimiento</h3><p>Recordatorios y mensajes personalizados.</p></div>
+<div class="card"><h3>💰 Resultados</h3><p>Orientado al crecimiento medible.</p></div>
 </section>
 
-<section class="stats">
-<div class="stat"><div class="num">3000+</div><div>Contactos</div></div>
-<div class="stat"><div class="num">85%</div><div>Tasa de respuesta</div></div>
-<div class="stat"><div class="num">4.7x</div><div>Más oportunidades</div></div>
-<div class="stat"><div class="num">$0</div><div>Sin inversión inicial</div></div>
-</section>
-
+<footer>© 2026 C1RCO Escalable · Todos los botones enlazan a WhatsApp 5491126328537.</footer>
 </body>
 </html>
