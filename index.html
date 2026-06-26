@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diversión Escalable | C1RCO Escalable</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{
+background:#030712;
+color:#fff;
+overflow-x:hidden;
+}
+body::before{
+content:'';
+position:fixed;
+width:800px;
+height:800px;
+background:#3b82f6;
+filter:blur(250px);
+opacity:.08;
+top:-300px;
+left:50%;
+transform:translateX(-50%);
+pointer-events:none;
+}
+.container{max-width:1200px;margin:auto;padding:0 20px}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:80px 20px;
+}
+.badge{
+display:inline-block;
+padding:12px 24px;
+border-radius:999px;
+background:rgba(245,158,11,.15);
+border:1px solid rgba(245,158,11,.25);
+color:#93c5fd;
+font-weight:600;
+margin-bottom:25px;
+}
+.logo{font-size:70px;font-weight:800;margin-bottom:20px}
+h1{
+font-size:76px;
+line-height:1.05;
+margin-bottom:20px;
+}
+.gradient{
+background:linear-gradient(90deg,#3b82f6,#06b6d4);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.subtitle{
+font-size:22px;
+color:#94a3b8;
+max-width:850px;
+margin:auto;
+line-height:1.8;
+}
+.cta{
+display:inline-block;
+margin-top:35px;
+padding:18px 42px;
+background:linear-gradient(135deg,#3b82f6,#06b6d4);
+color:#000;
+font-weight:700;
+text-decoration:none;
+border-radius:999px;
+box-shadow:0 20px 50px rgba(245,158,11,.25);
+}
+.section{padding:100px 0}
+.title{
+font-size:54px;
+text-align:center;
+margin-bottom:20px;
+}
+.sub{
+text-align:center;
+max-width:750px;
+margin:0 auto 60px;
+color:#94a3b8;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+.card{
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+padding:35px;
+border-radius:24px;
+}
+.card h3{margin:15px 0}
+.card p{color:#94a3b8;line-height:1.7}
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+.stat{
+background:#111827;
+padding:40px;
+border-radius:24px;
+text-align:center;
+border:1px solid rgba(255,255,255,.08);
+}
+.number{
+font-size:60px;
+font-weight:800;
+color:#3b82f6;
+}
+.pay{
+background:linear-gradient(180deg,#111827,#0f172a);
+padding:70px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,.08);
+text-align:center;
+}
+.pay h2{font-size:48px;margin-bottom:20px}
+.pay p{color:#94a3b8;font-size:20px;line-height:1.8}
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+.review{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+border-radius:24px;
+padding:30px;
+}
+.stars{
+font-size:22px;
+color:#fbbf24;
+margin-bottom:15px;
+}
+.review p{
+line-height:1.8;
+color:#dbeafe;
+margin-bottom:20px;
+}
+.author{font-weight:700}
+.role{font-size:14px;color:#94a3b8}
+.faq{
+max-width:900px;
+margin:auto;
+}
+.faq-item{
+background:#111827;
+padding:25px;
+margin-bottom:15px;
+border-radius:18px;
+border:1px solid rgba(255,255,255,.08);
+}
+.final{
+text-align:center;
+padding:120px 20px;
+}
+.final h2{
+font-size:60px;
+margin-bottom:20px;
+}
+.final p{
+max-width:800px;
+margin:auto;
+color:#94a3b8;
+font-size:22px;
+line-height:1.8;
+margin-bottom:35px;
+}
+footer{
+padding:35px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.08);
+color:#64748b;
+}
+@media(max-width:768px){
+h1{font-size:44px}
+.logo{font-size:42px}
+.title{font-size:36px}
+.final h2{font-size:40px}
+.pay{padding:35px}
+}
+</style>
+</head>
+<body>
+<style>
+.hero{
+background:
+radial-gradient(circle at center,rgba(245,158,11,.15),transparent 40%);
+}
+.card,.review,.stat,.faq-item{
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+transition:.3s;
+}
+.card:hover,.review:hover,.stat:hover{
+transform:translateY(-8px);
+border-color:rgba(245,158,11,.35);
+}
+.cta:hover{
+transform:translateY(-3px) scale(1.03);
+}
+.compare{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+margin-top:50px;
+}
+.compare-box{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+padding:40px;
+border-radius:24px;
+}
+.compare-box h3{
+margin-bottom:20px;
+font-size:30px;
+}
+.bad{border-color:rgba(239,68,68,.2)}
+.good{border-color:rgba(34,197,94,.2)}
+.compare ul{padding-left:20px;line-height:2}
+@media(max-width:768px){
+.compare{grid-template-columns:1fr}
+}
+</style>
+
+<section class="hero">
+<div>
+<div class="badge">🚀 MÁS DE 3000 CONTACTOS RECOMENDADOS</div>
+<div class="logo">C1RCO ESCALABLE</div>
+
+<h1>
+Escalá tus juegos con
+<span class="gradient">automatización inteligente</span>
+</h1>
+
+<p class="subtitle">
+Automatizamos procesos, optimizamos la experiencia de tus usuarios y escalamos proyectos con estrategias modernas, soporte personalizado y resultados medibles.
+</p>
+
+<a href="https://wa.me/5491126328537" class="cta">SOLICITAR DEMO</a>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="title">¿Por qué elegir C1RCO Escalable?</h2>
+<p class="sub">La mayoría de las empresas invierten en conseguir nuevos clientes mientras descuidan miles de contactos que ya mostraron interés.</p>
+
+<div class="grid">
+<div class="card"><h3>📲 Escalabilidad</h3><p>Recuperamos clientes inactivos mediante secuencias optimizadas.</p></div>
+<div class="card"><h3>⚡ Optimización</h3><p>Seguimientos automáticos funcionando 24/7.</p></div>
+<div class="card"><h3>🎯 Crecimiento</h3><p>Mensajes personalizados según cada perfil.</p></div>
+<div class="card"><h3>📈 Beneficios</h3><p>Transformamos contactos olvidados en oportunidades.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="pay">
+<h2>💰 Escalá sin límites</h2>
+<p>
+Nuestro objetivo es generar automatización inteligente utilizando tu propia base de datos. Nos enfocamos en oportunidades concretas y crecimiento medible.
+</p>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2 class="title">Más eficiente que gastar miles en publicidad</h2>
+<p class="sub">
+La mayoría de los negocios invierte constantemente en anuncios para conseguir clientes nuevos.
+C1RCO trabaja con personas que YA llegaron a tu negocio anteriormente.
+</p>
+
+<div class="compare">
+
+<div class="compare-box bad">
+<h3>💸 Publicidad Tradicional</h3>
+<ul>
+<li>Costos constantes en pauta.</li>
+<li>Competís contra cientos de anunciantes.</li>
+<li>Pagás por clics que no compran.</li>
+<li>Beneficios impredecibles.</li>
+<li>Necesitás seguir invirtiendo.</li>
+</ul>
+</div>
+
+<div class="compare-box good">
+<h3>🚀 Sistema Escalable</h3>
+<ul>
+<li>Reactivás contactos existentes.</li>
+<li>Sin necesidad de grandes presupuestos.</li>
+<li>Personas que ya mostraron interés.</li>
+<li>Mayor tasa de respuesta.</li>
+<li>Escalá sin límites.</li>
+</ul>
+</div>
+
+</div>
+
+<div class="pay" style="margin-top:40px">
+<h2>Ahorrá miles en pauta publicitaria</h2>
+<p>
+En lugar de perseguir clientes nuevos todos los días, recuperamos contactos que ya habían llegado a vos de forma orgánica o mediante campañas anteriores. Es una de las formas más rentables de generar nuevas ventas porque aprovechás activos que ya tenés.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="title">Beneficios</h2>
+
+<div class="stats">
+<div class="stat"><div class="number">24/7</div><p>Sistema activo</p></div>
+<div class="stat"><div class="number">100%</div><p>Personalizado</p></div>
+<div class="stat"><div class="number">3000+</div><p>Contactos sugeridos</p></div>
+<div class="stat"><div class="number">ROI</div><p>Enfoque en resultados</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="title">Casos de éxito</h2>
+<p class="sub">Experiencias de negocios que volvieron a monetizar su base de datos.</p>
+
+<div class="reviews">
+
+<div class="review"><div class="stars">★★★★★</div><p>Recuperamos clientes que no respondían hacía más de 6 meses. El retorno fue mucho más rápido de lo esperado.</p><div class="author">Dueño de Panel ✓</div></div>
+
+<div class="review"><div class="stars">★★★★★</div><p>Lo implementamos en pocos días y empezamos a recibir consultas nuevamente de clientes antiguos.</p><div class="author">Dueño de Panel ✓</div></div>
+
+<div class="review"><div class="stars">★★★★★</div><p>La automatización nos permitió generar oportunidades sin contratar más personal.</p><div class="author">Dueño de Panel ✓</div></div>
+
+<div class="review"><div class="stars">★★★★★</div><p>Teníamos más de 12.000 contactos olvidados. Hoy representan una parte importante de nuestras ventas.</p><div class="author">Dueño de Panel ✓</div></div>
+
+<div class="review"><div class="stars">★★★★★</div><p>Lo que más valoramos fue el seguimiento constante. Los clientes vuelven a interactuar.</p><div class="author">Dueño de Panel ✓</div></div>
+
+<div class="review"><div class="stars">★★★★★</div><p>Probamos otras alternativas antes, pero ninguna generó resultados tan consistentes.</p><div class="author">Dueño de Panel ✓</div></div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="title">Preguntas comunes</h2>
+
+<div class="faq">
+<div class="faq-item"><strong>¿Cuántos contactos necesito?</strong><br>Recomendamos una base de al menos 3000 contactos.</div>
+<div class="faq-item"><strong>¿Cuándo se ven resultados?</strong><br>Depende de cada negocio, pero muchas campañas muestran actividad durante las primeras semanas.</div>
+<div class="faq-item"><strong>¿Funciona para cualquier rubro?</strong><br>Sí, siempre que exista una base de clientes previa.</div>
+</div>
+
+</div>
+</section>
+
+<section class="final">
+<h2>Llevá tu proyecto al siguiente nivel</h2>
+<p>Descubrí cuánto potencial hay dentro de tus contactos actuales y empezá a generar nuevas oportunidades comerciales.</p>
+<a href="https://wa.me/5491126328537" class="cta">SOLICITAR DEMO</a>
+</section>
+
+<footer>
+C1RCO © 2026 · Sistema de Escalabilidad y Fidelización de Clientes
+</footer>
+
+</body>
+</html>
